@@ -1,0 +1,5 @@
+// import {
+//   "username/stash" @lib,
+// }
+
+pkgtype(kind: "executable")
