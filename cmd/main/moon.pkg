@@ -1,5 +1,9 @@
-// import {
-//   "username/stash" @lib,
-// }
+import {
+  "moonbitstack/moonetui/app",
+  "moonbitstack/moonetui/driver/native",
+  "moonbitstack/moonetui/widget",
+}
+
+supported_targets = "native"
 
 pkgtype(kind: "executable")

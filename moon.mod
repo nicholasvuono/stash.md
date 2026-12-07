@@ -24,3 +24,7 @@ keywords = []
 preferred_target = "wasm"
 
 description = ""
+
+import {
+  "moonbitstack/moonetui@0.4.5",
+}
